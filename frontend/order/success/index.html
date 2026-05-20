@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CheckoutLink - Pesanan Berhasil</title>
+    <link rel="stylesheet" href="../../styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="status-box">
+        <h1 style="margin: 0 0 8px">Pesanan Diterima!</h1>
+        <p class="muted" style="margin-top: 0">
+          ID Pesanan: <strong id="orderCode">-</strong>
+        </p>
+        <p id="instructionText">
+          Silakan lakukan pembayaran sesuai instruksi yang dikirimkan ke WhatsApp Anda.
+        </p>
+        <a id="waButton" class="button-primary" style="display: inline-flex; align-items: center; justify-content: center; text-decoration: none" href="#">
+          Chat Admin via WhatsApp
+        </a>
+        <div style="margin-top: 16px">
+          <a href="/order/" class="muted">Kembali ke Halaman Pesanan</a>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="../../scripts/success-page.js"></script>
+  </body>
+</html>

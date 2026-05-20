@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CheckoutLink - Konfirmasi Pesanan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="header">
+      <div class="header__brand">
+        <span class="header__brand-icon">CL</span>
+        <span>CheckoutLink</span>
+      </div>
+      <div class="header__status">
+        <span>🔒</span>
+        <span>Aman & Terpercaya</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h1 class="panel__title">Ringkasan Pesanan</h1>
+        <div class="order-card">
+          <div class="order-card__thumb">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0isIDCA9awcuC6olFLCcLYbF2hvuGzDqjmvBjhXkVgFa1oEzNEcGhm899qY8aX9Mf9pbIOBC3YKJmlKGXFHNNZfyvfNOvkLmhG4mxi_jcrsX2Sq8lukJ1np-eZhKK8Mnr-aQ4OBKb8GtYKF1A02Kvy4hcjFKhtdg0bnDA2Xv6QPkp_HK6arAxNZj0ej0ecsJsROjrvP0LcQsMJMUQ1A9dY5ggB1SQ-ytJqt2zGYggHCegiXn8AH11vOx4YaEeZzXl69Xl7eSzb5g8" alt="Premium Hoodie" />
+          </div>
+          <div class="order-card__body">
+            <p class="order-card__name">Premium Hoodie</p>
+            <p class="order-card__meta">Hitam / XL</p>
+            <div class="summary-row">
+              <p class="summary-row__label">Qty</p>
+              <p class="summary-row__value">1</p>
+            </div>
+            <div class="summary-row">
+              <p class="summary-row__label">Total</p>
+              <p class="summary-row__value">Rp 249.000</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel__title">Informasi Pengiriman</h2>
+        <form id="orderForm" class="form-group">
+          <div class="form-field" data-field="fullName">
+            <label class="form-label" for="fullName">Nama Lengkap</label>
+            <input class="form-input" type="text" id="fullName" name="fullName" placeholder="Contoh: Budi Santoso" autocomplete="name" />
+          </div>
+
+          <div class="form-field" data-field="whatsapp">
+            <label class="form-label" for="whatsapp">Nomor WhatsApp</label>
+            <input class="form-input" type="tel" id="whatsapp" name="whatsapp" placeholder="Contoh: 081234567890" autocomplete="tel" />
+          </div>
+
+          <div class="form-field" data-field="address">
+            <label class="form-label" for="address">Alamat Lengkap</label>
+            <textarea class="form-textarea" id="address" name="address" placeholder="Nama Jalan, RT/RW, Kelurahan, Kecamatan..." rows="4"></textarea>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="landmark">Patokan (Opsional)</label>
+            <input class="form-input" type="text" id="landmark" name="landmark" placeholder="Contoh: dekat minimarket" />
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="notes">Catatan (Opsional)</label>
+            <textarea class="form-textarea" id="notes" name="notes" placeholder="Instruksi tambahan untuk penjual atau kurir..." rows="3"></textarea>
+          </div>
+
+          <div class="panel" data-field="shipping">
+            <h2 class="panel__title">Pilih Pengiriman</h2>
+            <div class="selection-grid">
+              <label class="selection-card" for="shipping-jne">
+                <input type="radio" id="shipping-jne" name="shipping" value="JNE Reguler" checked />
+                <div class="selection-card__top">
+                  <div>
+                    <p class="selection-card__name">JNE Reguler</p>
+                    <p class="selection-card__description">Estimasi 2-3 hari</p>
+                  </div>
+                  <div class="selection-card__indicator"></div>
+                </div>
+                <p class="selection-card__price">Rp 15.000</p>
+              </label>
+
+              <label class="selection-card" for="shipping-jnt">
+                <input type="radio" id="shipping-jnt" name="shipping" value="J&T EZ" />
+                <div class="selection-card__top">
+                  <div>
+                    <p class="selection-card__name">J&T EZ</p>
+                    <p class="selection-card__description">Estimasi 2-4 hari</p>
+                  </div>
+                  <div class="selection-card__indicator"></div>
+                </div>
+                <p class="selection-card__price">Rp 16.000</p>
+              </label>
+
+              <label class="selection-card" for="shipping-sicepat">
+                <input type="radio" id="shipping-sicepat" name="shipping" value="SiCepat REG" />
+                <div class="selection-card__top">
+                  <div>
+                    <p class="selection-card__name">SiCepat REG</p>
+                    <p class="selection-card__description">Estimasi 1-3 hari</p>
+                  </div>
+                  <div class="selection-card__indicator"></div>
+                </div>
+                <p class="selection-card__price">Rp 14.500</p>
+              </label>
+            </div>
+          </div>
+
+          <div class="panel" data-field="payment">
+            <h2 class="panel__title">Metode Pembayaran</h2>
+            <div class="selection-grid">
+              <label class="selection-card" for="payment-transfer">
+                <input type="radio" id="payment-transfer" name="payment" value="Bank Transfer" checked />
+                <div class="selection-card__top">
+                  <div>
+                    <p class="selection-card__name">Bank Transfer</p>
+                    <p class="selection-card__description">Transfer BCA 1234567890 a.n. Brand</p>
+                  </div>
+                  <div class="selection-card__indicator"></div>
+                </div>
+              </label>
+
+              <label class="selection-card" for="payment-qris">
+                <input type="radio" id="payment-qris" name="payment" value="QRIS" />
+                <div class="selection-card__top">
+                  <div>
+                    <p class="selection-card__name">QRIS</p>
+                    <p class="selection-card__description">Scan kode untuk GoPay, OVO, Dana, dll.</p>
+                  </div>
+                  <div class="selection-card__indicator"></div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="action-bar">
+            <button class="cta-button" type="submit">Konfirmasi Pesanan</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CheckoutLink - Pesanan</title>
+    <link rel="stylesheet" href="../../styles.css" />
+  </head>
+  <body>
+    <main class="page-shell stack-md">
+      <div id="pageLoading" class="status-box">Memuat halaman pesanan...</div>
+      <div id="pageError" class="status-box hidden">
+        Gagal memuat halaman. Silakan coba lagi.
+      </div>
+
+      <div id="orderContent" class="hidden">
+        <section class="card">
+          <h2 class="section-title">Ringkasan Pesanan</h2>
+          <div style="display: flex; gap: 14px">
+            <img id="productImage" alt="Produk" src="" style="width: 80px; height: 80px; object-fit: cover; border-radius: 8px; border: 1px solid var(--outline-variant)" />
+            <div style="flex: 1">
+              <div id="productName" style="font-weight: 600"></div>
+              <div id="productVariant" class="muted"></div>
+              <div style="display: flex; justify-content: space-between; margin-top: 8px">
+                <span id="productQty" class="muted"></span>
+                <strong id="productPrice"></strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2 class="section-title">Informasi Pengiriman</h2>
+          <form id="checkoutForm" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="name">Nama Lengkap</label>
+              <input class="input" id="name" name="name" placeholder="Contoh: Budi Santoso" />
+              <div class="error-text" data-error-for="name"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="whatsapp">Nomor WhatsApp</label>
+              <input class="input" id="whatsapp" name="whatsapp" placeholder="Contoh: 081234567890" />
+              <div class="error-text" data-error-for="whatsapp"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="address">Alamat Lengkap</label>
+              <textarea class="textarea" id="address" name="address" rows="3" placeholder="Nama Jalan, RT/RW, Kelurahan, Kecamatan..."></textarea>
+              <div class="error-text" data-error-for="address"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="landmark">Patokan (Opsional)</label>
+              <input class="input" id="landmark" name="landmark" placeholder="Patokan alamat" />
+              <div class="error-text" data-error-for="landmark"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="notes">Catatan (Opsional)</label>
+              <input class="input" id="notes" name="notes" placeholder="Instruksi kurir" />
+              <div class="error-text" data-error-for="notes"></div>
+            </div>
+
+            <section class="card" style="padding: 0; border: none">
+              <h2 class="section-title">Pilih Pengiriman</h2>
+              <div id="shippingOptions"></div>
+              <div class="error-text" data-error-for="shipping_method_id"></div>
+            </section>
+
+            <section class="card" style="padding: 0; border: none">
+              <h2 class="section-title">Metode Pembayaran</h2>
+              <div id="paymentOptions"></div>
+              <div class="error-text" data-error-for="payment_method_id"></div>
+            </section>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <div id="bottomBar" class="bottom-bar hidden">
+      <div style="display: flex; justify-content: space-between; margin-bottom: 12px">
+        <span class="muted">Total Pembayaran</span>
+        <strong id="totalPrice">Rp 0</strong>
+      </div>
+      <button id="submitButton" class="button-primary" type="button">Konfirmasi Pesanan</button>
+      <div id="submitError" class="error-text" style="margin-top: 8px"></div>
+    </div>
+
+    <script type="module" src="../../scripts/order-page.js"></script>
+  </body>
+</html>

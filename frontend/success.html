@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CheckoutLink - Pesanan Diterima</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="success-shell">
+    <section class="success-card">
+      <div class="success-icon">✓</div>
+      <h1 class="success-title">Pesanan Diterima!</h1>
+      <p class="success-subtitle">Terima kasih, pesanan Anda sedang diproses.</p>
+      <div class="success-order" id="successOrderId">#CL-XXXXX</div>
+      <div class="success-box">
+        <div class="success-box__row">
+          <p class="success-box__label">Produk</p>
+          <p class="success-box__value" id="successProduct">Premium Hoodie</p>
+        </div>
+        <div class="success-box__row">
+          <p class="success-box__label">Total</p>
+          <p class="success-box__value" id="successTotal">Rp 249.000</p>
+        </div>
+      </div>
+      <p class="success-subtitle">Silakan lakukan pembayaran sesuai metode yang dipilih. Tim kami akan segera menghubungi Anda.</p>
+      <div class="success-actions">
+        <a class="cta-button" id="whatsappLink" href="#" target="_blank">Chat Admin via WhatsApp</a>
+        <a class="secondary-button success-link" id="returnLink" href="order.html">Kembali ke Halaman Order</a>
+      </div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
